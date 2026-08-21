@@ -116,9 +116,6 @@ int main(void)
     key_scan_tick();
     Button_Scan();
 
-
-
-
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */

@@ -20,7 +20,7 @@ void Display_Scan(void)
     HAL_GPIO_WritePin(DIG_CTRL3_GPIO_Port, DIG_CTRL3_Pin, GPIO_PIN_SET);
 
     /* ========== 2. 消隐（所有段 SET = 灭） ========== */
-    // a b c d e f g dp  (05732164)
+    // a b c d e f g dp  (65732104)
     HAL_GPIO_WritePin(Led_6_GPIO_Port, Led_6_Pin, GPIO_PIN_SET); // a
     HAL_GPIO_WritePin(Led_5_GPIO_Port, Led_5_Pin, GPIO_PIN_SET); // b (5)
     HAL_GPIO_WritePin(Led_7_GPIO_Port, Led_7_Pin, GPIO_PIN_SET); // c (7)
@@ -139,11 +139,8 @@ void Display_Scan(void)
 }
 
 
-
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 //——————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
-
-
 
 
 static void Button3_Add(void)
